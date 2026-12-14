@@ -1,0 +1,25 @@
+revision: 7ec025de885356e3b169adde15752e98d1877c0a
+total: 1970
+root_landmarks:
+  - LICENSE
+  - README.md
+file_groups:
+  - extension: .py
+    count: 195
+    kind: Python
+  - extension: .tf
+    count: 7
+    kind: Terraform
+  - extension: .md
+    count: 2
+    kind: Markdown
+  - extension: .js
+    count: 1
+    kind: JavaScript
+  - extension: .ts
+    count: 1
+    kind: TypeScript
+  - extension: .sh
+    count: 1
+    kind: shell
+reproduce: git ls-tree -r --name-only <revision>

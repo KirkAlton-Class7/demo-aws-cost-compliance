@@ -1,0 +1,7 @@
+execution_id: INIT-4e1727f542f7
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:50:19+00:00"
+commit: 7ec025de885356e3b169adde15752e98d1877c0a
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/demo_aws_cost_compliance
+observations: KirkAlton-Class7/demo_aws_cost_compliance contains 1970 tracked paths in the analyzed source tree. The largest recognized file groups are Python (195 .py files), Terraform (7 .tf files), Markdown (2 .md files), JavaScript (1 .js files), TypeScript (1 .ts files), shell (1 .sh files).
