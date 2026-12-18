@@ -6,7 +6,10 @@
     "build": "tsc"
   },
   "devDependencies": {
-    "typescript": "^5.4.2"
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3"
   },
-  "dependencies": {}
+  "dependencies": {
+    "@aws-sdk/client-cloudwatch": "3.1193.0"
+  }
 }

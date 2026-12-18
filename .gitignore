@@ -7,3 +7,10 @@ dist/
 __pycache__/
 .idea/
 .DS_Store
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
+
+# Keep Lambda application files and rebuild installed packages locally.
+/lambdas/auto_remediate_required_tags/package/*/
+/lambdas/auto_remediate_required_tags/package/six.py
